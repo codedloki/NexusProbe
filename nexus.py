@@ -19,7 +19,7 @@ class Scannner:
             print(ext_data)
             ip_pattern = r"\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}"
             ext_ips = re.findall(ip_pattern, ext_data)
-            print("E:", ext_ips)
+            # print("E:", ext_ips)
             print("Extracted Ips : ", list(ext_ips))
         print(f"Finished Reading {self.file}")
 
